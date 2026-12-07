@@ -6,8 +6,8 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pduration=2000&color=F5B301&center=true&vCenter=true&width=600&lines=Building+modern+and+scalable+software;Node.js+%7C+REST+APIs+%7C+Data+%26+AI;Passionate+about+clean+energy+tech+%F0%9F%87%B9%F0%9F%87%B3)
 
-![Profile views](https://komarev.com/ghpvc/?username=tlilisoulaymen-pixel&color=f5b301&style=flat-square)
-![Followers](https://img.shields.io/github/followers/tlilisoulaymen-pixel?style=flat-square&color=4aa3ff)
+![Profile views](https://komarev.com/ghpvc/?username=TLILI-SOULAYMEN&color=f5b301&style=flat-square)
+![Followers](https://img.shields.io/github/followers/TLILI-SOULAYMEN?style=flat-square&color=4aa3ff)
 
 </div>
 
@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I enjoy working across frontend and backend develo
 <tr>
 <td>
 
-### ☀️ [SolarTwin Tunisia](https://github.com/tlilisoulaymen-pixel/SolarTwin-Tunisia)
+### ☀️ [SolarTwin Tunisia](https://github.com/TLILI-SOULAYMEN/SolarTwin-Tunisia)
 Digital twin of a solar micro-grid: **forecasting · anomaly detection (Fault Lab) · battery optimisation**, with a zero-dependency Node.js REST API (validation, rate limiting, API-key auth, incident log, automated tests).
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -62,10 +62,10 @@ Digital twin of a solar micro-grid: **forecasting · anomaly detection (Fault La
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=tlilisoulaymen-pixel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tlilisoulaymen-pixel&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=TLILI-SOULAYMEN&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TLILI-SOULAYMEN&layout=compact&theme=tokyonight&hide_border=true)
 
-![Streak](https://streak-stats.demolab.com?user=tlilisoulaymen-pixel&theme=tokyonight&hide_border=true)
+![Streak](https://streak-stats.demolab.com?user=TLILI-SOULAYMEN&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -73,7 +73,7 @@ Digital twin of a solar micro-grid: **forecasting · anomaly detection (Fault La
 
 ## 📫 Let's connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tlilisoulaymen-pixel)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TLILI-SOULAYMEN)
 
 <div align="center">
 
